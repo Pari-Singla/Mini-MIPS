@@ -12,6 +12,7 @@ Complete Verilog implementation of IITK-Mini-MIPS processor with:
 
 Repository Structure
 --------------------
+```
 IITK-Mini-MIPS/
 ├── src/                  # Verilog source files
 │   ├── alu.v            # Arithmetic Logic Unit
@@ -32,7 +33,7 @@ IITK-Mini-MIPS/
 │   ├── insertion_sort_tb.v # Insertion Sort Test
 │   ├── fp_sub_tb.v        # FP Subtraction
 │   └── int_mul_tb.v      # Integer Multiplication
-
+```
 Key Features
 ------------
 1. Core Processor:
